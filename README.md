@@ -159,7 +159,6 @@ Example output:
 
 ```
 Prediction: Survived
-Survival Probability: 92%
 ```
 
 ---
