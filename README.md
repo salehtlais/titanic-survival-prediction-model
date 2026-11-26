@@ -265,7 +265,7 @@ git commit -m "Initial commit - Titanic survival prediction project"
 Connect GitHub repository:
 
 ```bash
-git remote add origin https://github.com/your-username/Predicting-Titanic-Survivors.git
+git remote add origin https://github.com/salehtlais/Predicting-Titanic-Survivors.git
 ```
 
 Push:
