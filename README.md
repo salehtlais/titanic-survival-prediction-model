@@ -94,7 +94,7 @@ Project workflow:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Predicting-Titanic-Survivors.git
+git clone https://github.com/salehtlais/Predicting-Titanic-Survivors.git
 ```
 
 ### Navigate to the project folder
